@@ -1,0 +1,2 @@
+mes_ano;data_emissao;fornecedor;cnpj_fornecedor;numero_nf;valor_total;tipo_gasto;centro_custo_sienge;descricao;forma_pagamento;cartao_corporativo;status_conciliacao;observacoes
+01/2025;03/01/2025;AUTO POSTO VIA PRAIA LTDA;10203539000100;0024082;254,99;Combustível;Administração Central;Gasolina comum;Cartão Corporativo;Sim;Pendente;Não identificado na imagem
